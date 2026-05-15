@@ -31,7 +31,7 @@
 
 **Channapatna Namma Pride** is a production-ready Android application designed to combat counterfeit wooden toys and empower consumers to discover authentic Channapatna craftsmanship. 
 
-Channapatna, a small town in Karnataka, India, is renowned for its vibrant wooden toys and handicrafts—a centuries-old tradition. This app bridges the gap between authentic artisans and conscious consumers.
+Channapatna, a small town in Karnataka, India, is renowned for its vibrant wooden toys and handicrafts—a centuries-old tradition. This app bridges the gap between authentic artisans and consciou[...]
 
 ### Core Mission
 - **Authenticating toys** via unique 6-digit verification codes
@@ -140,6 +140,16 @@ Firestore Database
 | | | | |
 |:---:|:---:|:---:|:---:|
 | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM.jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM.jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM%20(1).jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM%20(2).jpeg) |
+
+</div>
+
+### Additional Screenshots
+
+<div align="center">
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![](./app/WhatsApp%20Image%202026-05-15%20at%209.59.54%20PM.jpeg) | | | |
 
 </div>
 
