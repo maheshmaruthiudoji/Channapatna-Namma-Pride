@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ಚನ್ನಪಟ್ಟಣ ನಮ್ಮ ಪ್ರೈಡ್</string>
+    <string name="login">ಲಾಗಿನ್</string>
+    <string name="register">ನೋಂದಣಿ</string>
+    <string name="logout">ಲಾಗ್ ಔಟ್</string>
+    <string name="verify">ಪರಿಶೀಲಿಸಿ</string>
+    <string name="toy">ಆಟಿಕೆ</string>
+    <string name="verify_my_toy">ನನ್ನ ಆಟಿಕೆಯನ್ನು ಪರಿಶೀಲಿಸಿ</string>
+    <string name="how_made">ಇದನ್ನು ಹೇಗೆ ತಯಾರಿಸುತ್ತಾರೆ</string>
+    <string name="meet_maker">ಕಾರಿಗರನ್ನು ಭೇಟಿ ಮಾಡಿ</string>
+    <string name="toy_catalog">ಆಟಿಕೆಗಳ ಪಟ್ಟಿ</string>
+    <string name="ask_toys">ಚನ್ನಪಟ್ಟಣ ಆಟಿಕೆಗಳ ಬಗ್ಗೆ ಕೇಳಿ</string>
+    <string name="invalid_id">ತಪ್ಪಾದ ಐಡಿ. 6 ಅಂಕಿಯ ಕೋಡ್ ಪರಿಶೀಲಿಸಿ.</string>
+    <string name="enter_toy_id">6 ಅಂಕಿಯ ಆಟಿಕೆ ಐಡಿ ನಮೂದಿಸಿ</string>
+</resources>

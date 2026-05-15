@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sun_yellow">#FFD43B</color>
+    <color name="lac_red">#D72638</color>
+    <color name="leaf_green">#1B998B</color>
+    <color name="royal_blue">#255C99</color>
+    <color name="ivory">#FFF8E7</color>
+    <color name="charcoal">#222222</color>
+    <color name="soft_gold">#F2C14E</color>
+    <color name="card_white">#FFFFFF</color>
+</resources>

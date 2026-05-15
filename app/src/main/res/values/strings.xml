@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Channapatna Namma Pride</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="verify">Verify</string>
+    <string name="toy">Toy</string>
+    <string name="verify_my_toy">Verify My Toy</string>
+    <string name="how_made">How It\'s Made</string>
+    <string name="meet_maker">Meet the Maker</string>
+    <string name="toy_catalog">Toy Catalog</string>
+    <string name="ask_toys">Ask about Channapatna Toys</string>
+    <string name="invalid_id">Invalid ID. Please check the 6-digit code.</string>
+    <string name="enter_toy_id">Enter 6-digit Toy ID</string>
+</resources>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "270770194198",
+    "project_id": "channapatna-namma-pride-8a03f",
+    "firebase_url": "https://channapatna-namma-pride-8a03f-default-rtdb.firebaseio.com/",
+    "storage_bucket": "channapatna-namma-pride-8a03f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:270770194198:android:f6676fb9eb5daa8b453237",
+        "android_client_info": {
+          "package_name": "com.example.channapatnanammapride"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAvo7K9lO7PbqqjbGQvWXOZ16cYfFGbo_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

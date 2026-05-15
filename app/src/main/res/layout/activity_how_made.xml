@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/how_made"
+            android:textColor="@color/lac_red"
+            android:textSize="30sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_card"
+            android:lineSpacingExtra="5dp"
+            android:padding="18dp"
+            android:text="1. Selecting Hale Wood\nArtisans choose soft, light wood that can be safely shaped on a lathe.\n\n2. Turning the Form\nThe block is fixed on a hand or power lathe. Skilled hands carve curves, rings, and toy silhouettes while the wood spins.\n\n3. Natural Lac Dye\nLac, a natural resin, is mixed with safe pigments. The color stick touches the warm spinning wood and melts into a glossy coating.\n\n4. Polishing\nA dry palm leaf or cloth polishes the surface until the toy shines without synthetic paint.\n\n5. Story and Verification\nThe unique toy ID connects each piece to its artisan, workshop, and cultural story."
+            android:textColor="@color/charcoal"
+            android:textSize="17sp" />
+
+        <Button
+            android:id="@+id/videoButton"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="@color/royal_blue"
+            android:text="Watch Mock Making Video"
+            android:textColor="@android:color/white"
+            android:textStyle="bold" />
+    </LinearLayout>
+</ScrollView>

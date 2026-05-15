@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_app">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Namma Pride"
+            android:textColor="@color/lac_red"
+            android:textSize="34sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="A colorful authenticity and storytelling passport for Channapatna wooden toys."
+            android:textColor="@color/charcoal"
+            android:textSize="16sp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:columnCount="2">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/verifyCard"
+                style="@style/HomeCard"
+                app:cardBackgroundColor="@color/sun_yellow">
+                <TextView style="@style/HomeCardText" android:text="@string/verify_my_toy" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/howCard"
+                style="@style/HomeCard"
+                app:cardBackgroundColor="@color/lac_red">
+                <TextView style="@style/HomeCardText" android:text="@string/how_made" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/makerCard"
+                style="@style/HomeCard"
+                app:cardBackgroundColor="@color/leaf_green">
+                <TextView style="@style/HomeCardText" android:text="@string/meet_maker" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/catalogCard"
+                style="@style/HomeCard"
+                app:cardBackgroundColor="@color/royal_blue">
+                <TextView style="@style/HomeCardText" android:text="@string/toy_catalog" />
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/chatCard"
+                style="@style/HomeCardWide"
+                app:cardBackgroundColor="@color/soft_gold">
+                <TextView style="@style/HomeCardText" android:text="@string/ask_toys" />
+            </androidx.cardview.widget.CardView>
+        </GridLayout>
+
+        <Button
+            android:id="@+id/seedButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="18dp"
+            android:backgroundTint="@color/charcoal"
+            android:text="Seed Firebase Demo Data"
+            android:textColor="@android:color/white" />
+
+        <Button
+            android:id="@+id/logoutButton"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="@color/lac_red"
+            android:text="@string/logout"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+</ScrollView>
