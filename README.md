@@ -31,8 +31,9 @@
 
 **Channapatna Namma Pride** is a production-ready Android application designed to combat counterfeit wooden toys and empower consumers to discover authentic Channapatna craftsmanship. 
 
-Channapatna, a small town in Karnataka, India, is renowned for its vibrant wooden toys and handicrafts—a centuries-old tradition. This app bridges the gap between authentic artisans and conscious consumers by:
+Channapatna, a small town in Karnataka, India, is renowned for its vibrant wooden toys and handicrafts—a centuries-old tradition. This app bridges the gap between authentic artisans and conscious consumers.
 
+### Core Mission
 - **Authenticating toys** via unique 6-digit verification codes
 - **Telling artisan stories** to celebrate craftsmanship and heritage
 - **Providing transparency** about toy origin, maker, and workshop location
@@ -122,13 +123,25 @@ Firestore Database
 
 ## 📱 Screenshots
 
-| Login | Register | Dashboard | Verification |
-|-------|----------|-----------|--------------|
-| ![Login](./app/WhatsApp%20Image%202026-05-15%20at%209.41.30%20PM%20(1).jpeg) | ![Register](./app/WhatsApp%20Image%202026-05-15%20at%209.41.30%20PM.jpeg) | ![Dashboard](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM.jpeg) | ![Verification](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM%20(1).jpeg) |
+### User Authentication & Dashboard
 
-| Toy Details | Artisans | Map View | Chatbot |
-|-------------|----------|----------|---------|
-| ![Toys](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM.jpeg) | ![Artisans](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM.jpeg) | ![Map](./app/WhatsApp%20Image%202026-05-15%20at%209.41.33%20PM.jpeg) | ![Chat](./app/WhatsApp%20Image%202026-05-15%20at%209.41.34%20PM.jpeg) |
+<div align="center">
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.30%20PM%20(1).jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.30%20PM.jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM%20(1).jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM%20(2).jpeg) |
+
+</div>
+
+### Features & Artisan Gallery
+
+<div align="center">
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM.jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM.jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM%20(1).jpeg) | ![](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM%20(2).jpeg) |
+
+</div>
 
 ---
 
@@ -433,4 +446,3 @@ For issues, questions, or suggestions:
 **Made with ❤️ by Mahesh Maruthi Udoji**
 
 *Celebrating heritage, preserving authenticity, supporting artisans.*
-
