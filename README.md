@@ -15,6 +15,13 @@ Production-style Android app for authenticating Channapatna wooden toys and tell
 - Simulated GenAI chatbot for Channapatna toy questions
 - English and Kannada string resources
 
+## App Screenshots
+
+| | | | |
+|---|---|---|---|
+| ![Screenshot 1](./app/WhatsApp%20Image%202026-05-15%20at%209.41.30%20PM%20(1).jpeg) | ![Screenshot 2](./app/WhatsApp%20Image%202026-05-15%20at%209.41.30%20PM.jpeg) | ![Screenshot 3](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM%20(1).jpeg) | ![Screenshot 4](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM%20(2).jpeg) |
+| ![Screenshot 5](./app/WhatsApp%20Image%202026-05-15%20at%209.41.31%20PM.jpeg) | ![Screenshot 6](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM%20(1).jpeg) | ![Screenshot 7](./app/WhatsApp%20Image%202026-05-15%20at%209.41.32%20PM.jpeg) | |
+
 ## Firebase schema
 
 ```text
@@ -62,4 +69,4 @@ Valid demo toy IDs:
 
 ## Project explanation
 
-The app protects authenticity by tying a 6-digit toy ID to a Firestore document. A buyer signs in, enters the ID, and receives the linked toy, artisan, workshop, and photo. The heritage layer is added through the making-process page, maker directory, map pins, toy catalog, Kannada localization, and a simple GenAI-style chatbot with predefined educational answers.
+The app protects authenticity by tying a 6-digit toy ID to a Firestore document. A buyer signs in, enters the ID, and receives the linked toy, artisan, workshop, and photo. The heritage layer is a[...]
